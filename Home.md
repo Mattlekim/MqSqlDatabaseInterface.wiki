@@ -48,3 +48,6 @@ to send a score
 
 to get a leaderboard
 `server.GetLeaderBoard("lb0", LeaderboardServer.SortOrder.Desending);`
+
+## Limitations
+There is currently no encryption on the sending of scores
