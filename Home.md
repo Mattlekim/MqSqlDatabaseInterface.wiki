@@ -29,12 +29,12 @@ Now set the url to the getleaderboard.php and submitscore.php
 
 Next you need to attach to the onHttpsucesses
 first create a function
- `static void OnGetLeaderBoard(object o)`
+` static void OnGetLeaderBoard(object o)`
         `{`
             `if (o == null)`
                 `return;`
-            List<HighScore> scores = (List<HighScore>)o; //get the scores
-            //here you can do your code to handle the highscores
+            `List<HighScore> scores = (List<HighScore>)o; //get the scores`
+            `//here you can do your code to handle the highscores`
         `}`
 
 next you need to login to the server before you can use it
